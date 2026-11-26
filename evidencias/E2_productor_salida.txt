@@ -1,0 +1,66 @@
+﻿Iniciando emisi¾n de 60 eventos al topic 'telemetria-frio'...
+
+[01/60] VehÝculo: CAM-01 | Temp: -19.1 ░C | Partici¾n: 2 | Offset: 0
+[02/60] VehÝculo: CAM-02 | Temp: -18.6 ░C | Partici¾n: 1 | Offset: 0
+[03/60] VehÝculo: CAM-03 | Temp: -21.6 ░C | Partici¾n: 0 | Offset: 0
+[04/60] VehÝculo: CAM-04 | Temp: -20.7 ░C | Partici¾n: 1 | Offset: 1
+[05/60] VehÝculo: CAM-01 | Temp: -20.9 ░C | Partici¾n: 2 | Offset: 1
+[06/60] VehÝculo: CAM-02 | Temp: -20.9 ░C | Partici¾n: 1 | Offset: 2
+[07/60] VehÝculo: CAM-03 | Temp: -18.8 ░C | Partici¾n: 0 | Offset: 1
+[08/60] VehÝculo: CAM-04 | Temp: -19.8 ░C | Partici¾n: 1 | Offset: 3
+[09/60] VehÝculo: CAM-01 | Temp: -14.1 ░C | Partici¾n: 2 | Offset: 2 [ALERTA FR═O]
+[10/60] VehÝculo: CAM-02 | Temp: -22.0 ░C | Partici¾n: 1 | Offset: 4
+[11/60] VehÝculo: CAM-03 | Temp: -18.5 ░C | Partici¾n: 0 | Offset: 2
+[12/60] VehÝculo: CAM-04 | Temp: -20.6 ░C | Partici¾n: 1 | Offset: 5
+[13/60] VehÝculo: CAM-01 | Temp: -14.8 ░C | Partici¾n: 2 | Offset: 3 [ALERTA FR═O]
+[14/60] VehÝculo: CAM-02 | Temp: -14.8 ░C | Partici¾n: 1 | Offset: 6 [ALERTA FR═O]
+[15/60] VehÝculo: CAM-03 | Temp: -21.7 ░C | Partici¾n: 0 | Offset: 3
+[16/60] VehÝculo: CAM-04 | Temp: -18.2 ░C | Partici¾n: 1 | Offset: 7
+[17/60] VehÝculo: CAM-01 | Temp: -21.9 ░C | Partici¾n: 2 | Offset: 4
+[18/60] VehÝculo: CAM-02 | Temp: -20.7 ░C | Partici¾n: 1 | Offset: 8
+[19/60] VehÝculo: CAM-03 | Temp: -19.0 ░C | Partici¾n: 0 | Offset: 4
+[20/60] VehÝculo: CAM-04 | Temp: -21.3 ░C | Partici¾n: 1 | Offset: 9
+[21/60] VehÝculo: CAM-01 | Temp: -14.3 ░C | Partici¾n: 2 | Offset: 5 [ALERTA FR═O]
+[22/60] VehÝculo: CAM-02 | Temp: -21.1 ░C | Partici¾n: 1 | Offset: 10
+[23/60] VehÝculo: CAM-03 | Temp: -19.9 ░C | Partici¾n: 0 | Offset: 5
+[24/60] VehÝculo: CAM-04 | Temp: -21.4 ░C | Partici¾n: 1 | Offset: 11
+[25/60] VehÝculo: CAM-01 | Temp: -19.9 ░C | Partici¾n: 2 | Offset: 6
+[26/60] VehÝculo: CAM-02 | Temp: -18.9 ░C | Partici¾n: 1 | Offset: 12
+[27/60] VehÝculo: CAM-03 | Temp: -21.2 ░C | Partici¾n: 0 | Offset: 6
+[28/60] VehÝculo: CAM-04 | Temp: -19.8 ░C | Partici¾n: 1 | Offset: 13
+[29/60] VehÝculo: CAM-01 | Temp: -19.3 ░C | Partici¾n: 2 | Offset: 7
+[30/60] VehÝculo: CAM-02 | Temp: -19.3 ░C | Partici¾n: 1 | Offset: 14
+[31/60] VehÝculo: CAM-03 | Temp: -19.4 ░C | Partici¾n: 0 | Offset: 7
+[32/60] VehÝculo: CAM-04 | Temp: -18.7 ░C | Partici¾n: 1 | Offset: 15
+[33/60] VehÝculo: CAM-01 | Temp: -17.4 ░C | Partici¾n: 2 | Offset: 8 [ALERTA FR═O]
+[34/60] VehÝculo: CAM-02 | Temp: -20.1 ░C | Partici¾n: 1 | Offset: 16
+[35/60] VehÝculo: CAM-03 | Temp: -20.8 ░C | Partici¾n: 0 | Offset: 8
+[36/60] VehÝculo: CAM-04 | Temp: -19.3 ░C | Partici¾n: 1 | Offset: 17
+[37/60] VehÝculo: CAM-01 | Temp: -16.4 ░C | Partici¾n: 2 | Offset: 9 [ALERTA FR═O]
+[38/60] VehÝculo: CAM-02 | Temp: -19.8 ░C | Partici¾n: 1 | Offset: 18
+[39/60] VehÝculo: CAM-03 | Temp: -21.1 ░C | Partici¾n: 0 | Offset: 9
+[40/60] VehÝculo: CAM-04 | Temp: -18.3 ░C | Partici¾n: 1 | Offset: 19
+[41/60] VehÝculo: CAM-01 | Temp: -18.4 ░C | Partici¾n: 2 | Offset: 10
+[42/60] VehÝculo: CAM-02 | Temp: -21.6 ░C | Partici¾n: 1 | Offset: 20
+[43/60] VehÝculo: CAM-03 | Temp: -19.0 ░C | Partici¾n: 0 | Offset: 10
+[44/60] VehÝculo: CAM-04 | Temp: -19.5 ░C | Partici¾n: 1 | Offset: 21
+[45/60] VehÝculo: CAM-01 | Temp: -18.3 ░C | Partici¾n: 2 | Offset: 11
+[46/60] VehÝculo: CAM-02 | Temp: -21.4 ░C | Partici¾n: 1 | Offset: 22
+[47/60] VehÝculo: CAM-03 | Temp: -14.9 ░C | Partici¾n: 0 | Offset: 11 [ALERTA FR═O]
+[48/60] VehÝculo: CAM-04 | Temp: -18.8 ░C | Partici¾n: 1 | Offset: 23
+[49/60] VehÝculo: CAM-01 | Temp: -20.2 ░C | Partici¾n: 2 | Offset: 12
+[50/60] VehÝculo: CAM-02 | Temp: -18.5 ░C | Partici¾n: 1 | Offset: 24
+[51/60] VehÝculo: CAM-03 | Temp: -19.1 ░C | Partici¾n: 0 | Offset: 12
+[52/60] VehÝculo: CAM-04 | Temp: -19.1 ░C | Partici¾n: 1 | Offset: 25
+[53/60] VehÝculo: CAM-01 | Temp: -16.0 ░C | Partici¾n: 2 | Offset: 13 [ALERTA FR═O]
+[54/60] VehÝculo: CAM-02 | Temp: -18.2 ░C | Partici¾n: 1 | Offset: 26
+[55/60] VehÝculo: CAM-03 | Temp: -20.8 ░C | Partici¾n: 0 | Offset: 13
+[56/60] VehÝculo: CAM-04 | Temp: -19.3 ░C | Partici¾n: 1 | Offset: 27
+[57/60] VehÝculo: CAM-01 | Temp: -18.6 ░C | Partici¾n: 2 | Offset: 14
+[58/60] VehÝculo: CAM-02 | Temp: -19.5 ░C | Partici¾n: 1 | Offset: 28
+[59/60] VehÝculo: CAM-03 | Temp: -20.0 ░C | Partici¾n: 0 | Offset: 14
+[60/60] VehÝculo: CAM-04 | Temp: -19.8 ░C | Partici¾n: 1 | Offset: 29
+
+--- RESUMEN DE EMISIËN ---
+Total eventos enviados: 60
+Total anomalÝas emitidas (> -18.0 ░C): 8

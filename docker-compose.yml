@@ -1,0 +1,28 @@
+services:
+  kafka:
+    image: apache/kafka:4.0.0
+    container_name: kafka-friosur
+    ports:
+      - "9092:9092"
+    environment:
+      # Identificador único del nodo en el clúster KRaft
+      KAFKA_NODE_ID: 1
+      # Rol combinado: actúa como controlador de metadatos y como broker de datos
+      KAFKA_PROCESS_ROLES: broker,controller
+      # Quórum de controladores (formato: id@host:puerto)
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      
+      # Definición de interfaces de red (Listeners)
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093
+      # Dirección que Kafka anuncia a los clientes externos (tu script Python en localhost)
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      # Mapeo de protocolos de seguridad
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      
+      # Ajustes obligatorios para un clúster de 1 solo nodo (en producción serían 3)
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0

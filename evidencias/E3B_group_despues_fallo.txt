@@ -1,0 +1,5 @@
+﻿
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                             HOST            CLIENT-ID
+grupo-alertas-frio telemetria-frio 0          45              45              0               kafka-python-2.2.3-17a1cb3b-0ed1-4fd1-9d9d-b0604409fff2 /172.20.0.1     kafka-python-2.2.3
+grupo-alertas-frio telemetria-frio 2          45              45              0               kafka-python-2.2.3-17a1cb3b-0ed1-4fd1-9d9d-b0604409fff2 /172.20.0.1     kafka-python-2.2.3
+grupo-alertas-frio telemetria-frio 1          90              90              0               kafka-python-2.2.3-17a1cb3b-0ed1-4fd1-9d9d-b0604409fff2 /172.20.0.1     kafka-python-2.2.3
